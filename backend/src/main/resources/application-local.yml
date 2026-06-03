@@ -23,7 +23,7 @@ jwt:
   refresh-expiration: 604800000
 
 kakao:
-  rest-api-key: ${KAKAO_REST_API_KEY:dummy}
+  rest-api-key: 66a6e61fd9bc2c1afde19f649b481796
 
 weather:
   api-key: ${OPENWEATHER_API_KEY:dummy}

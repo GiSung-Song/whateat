@@ -16,6 +16,9 @@ public enum ErrorCode {
     // Food
     FOOD_NOT_FOUND(HttpStatus.NOT_FOUND, "음식 정보를 찾을 수 없습니다."),
 
+    // Recommendation
+    RESTAURANT_HISTORY_NOT_FOUND(HttpStatus.NOT_FOUND, "식당 기록을 찾을 수 없습니다."),
+
     // External API
     KAKAO_API_ERROR(HttpStatus.BAD_GATEWAY, "카카오 API 호출에 실패했습니다."),
     WEATHER_API_ERROR(HttpStatus.BAD_GATEWAY, "날씨 API 호출에 실패했습니다."),
